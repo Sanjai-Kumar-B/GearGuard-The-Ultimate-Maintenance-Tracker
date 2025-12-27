@@ -213,7 +213,7 @@ const EquipmentDetail = () => {
               <div className="space-y-3">
                 {requests.map((request) => (
                   <motion.div
-                    key={request.id}
+                    key={request._id}
                     whileHover={{ scale: 1.01 }}
                     className="border rounded-lg p-4 hover:shadow-md transition-shadow"
                   >

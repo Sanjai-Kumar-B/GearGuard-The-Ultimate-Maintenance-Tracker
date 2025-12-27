@@ -92,12 +92,12 @@ const EquipmentList = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filteredEquipment.map((item, index) => (
             <motion.div
-              key={item.id}
+              key={item._id}
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: index * 0.05 }}
               whileHover={{ scale: 1.02 }}
-              onClick={() => navigate(`/equipment/${item.id}`)}
+              onClick={() => navigate(`/equipment/${item._id}`)}
               className="bg-white rounded-lg shadow hover:shadow-lg p-6 cursor-pointer"
             >
               <div className="flex justify-between items-start mb-4">

@@ -40,7 +40,7 @@ const RecentRequests = ({ requests }) => {
           </thead>
           <tbody className="bg-white divide-y divide-gray-200">
             {requests.map((request) => (
-              <tr key={request.id} className="hover:bg-gray-50 cursor-pointer">
+              <tr key={request._id} className="hover:bg-gray-50 cursor-pointer">
                 <td className="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">
                   {request.subject}
                 </td>

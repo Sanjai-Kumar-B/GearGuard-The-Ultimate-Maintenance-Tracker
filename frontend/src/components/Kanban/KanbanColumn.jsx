@@ -38,7 +38,7 @@ const KanbanColumn = ({ stage, requests }) => {
             }`}
           >
             {requests.map((request, index) => (
-              <RequestCard key={request.id} request={request} index={index} />
+              <RequestCard key={request._id} request={request} index={index} />
             ))}
             {provided.placeholder}
           </div>

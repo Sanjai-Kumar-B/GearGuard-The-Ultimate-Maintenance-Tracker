@@ -232,7 +232,7 @@ const EquipmentForm = () => {
               >
                 <option value="">Select Team</option>
                 {teams.map((team) => (
-                  <option key={team.id} value={team.name}>
+                  <option key={team._id} value={team.name}>
                     {team.name}
                   </option>
                 ))}

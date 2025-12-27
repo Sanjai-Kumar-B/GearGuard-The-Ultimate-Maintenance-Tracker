@@ -37,7 +37,7 @@ const CalendarView = () => {
           (request) => request.scheduledDate && request.type === "Preventive"
         )
         .map((request) => ({
-          id: request.id,
+          id: request._id,
           title: `${request.subject} - ${request.equipmentName}`,
           start: new Date(request.scheduledDate),
           end: new Date(request.scheduledDate),

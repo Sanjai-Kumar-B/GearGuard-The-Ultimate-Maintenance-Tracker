@@ -53,7 +53,7 @@ const RequestForm = () => {
 
   const handleEquipmentChange = (e) => {
     const selectedId = e.target.value;
-    const selectedEquipment = equipment.find((eq) => eq.id === selectedId);
+    const selectedEquipment = equipment.find((eq) => eq._id === selectedId);
 
     if (selectedEquipment) {
       setFormData({
@@ -183,7 +183,7 @@ const RequestForm = () => {
             >
               <option value="">Select Equipment</option>
               {equipment.map((eq) => (
-                <option key={eq.id} value={eq.id}>
+                <option key={eq._id} value={eq._id}>
                   {eq.name} - {eq.serialNumber} ({eq.department})
                 </option>
               ))}

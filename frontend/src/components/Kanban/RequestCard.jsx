@@ -15,7 +15,7 @@ const RequestCard = ({ request, index }) => {
   };
 
   return (
-    <Draggable draggableId={request.id} index={index}>
+    <Draggable draggableId={request._id} index={index}>
       {(provided, snapshot) => (
         <motion.div
           ref={provided.innerRef}
